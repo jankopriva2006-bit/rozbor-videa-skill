@@ -1,6 +1,6 @@
 ---
 name: rozbor-videa
-description: Sebekritický rozbor vlastního videa PO KAŽDÉM zveřejnění (TikTok, YouTube Shorts i dlouhá videa, Instagram Reels) – zhlédnout díl i předchozí díl po sobě, změřit začátek, tmu, ticho a statické úseky, přečíst retenci v analytice, sepsat chyby a konkrétní řešení a opravy zapracovat do výroby dalšího dílu. Spouštět po každém zveřejněném videu nebo příkazem /rozbor-videa.
+description: Sebekritický rozbor vlastního videa PO KAŽDÉM zveřejnění (TikTok, YouTube Shorts i dlouhá videa, Instagram Reels) – zhlédnout díl i předchozí díl po sobě, změřit začátek, tmu, ticho a statické úseky, přečíst retenci v analytice, sepsat chyby a konkrétní řešení, opravy zapracovat do výroby dalšího dílu a poučení uložit tak, aby je automaticky dostal každý další díl i nová série. Spouštět po každém zveřejněném videu nebo příkazem /rozbor-videa.
 ---
 
 # Rozbor vlastního videa (po každém zveřejnění)
@@ -40,6 +40,10 @@ python rozbor.py <video.mp4> [výstupní_složka]
 - Zapsat poznámku **„<Kanál/série> – rozbor <díl>“**, u série jednu průběžnou poznámku doplňovat. Obsah: čísla, co jsem viděl (konkrétně, s časy), tabulka **problém → řešení**, měřítko úspěchu pro další díl.
 - Opravitelné věci **rovnou zapracovat do výrobního postupu nebo kódu**, aby je další díl měl automaticky. Před změnou zálohovat a změnu vyzkoušet na kopii.
 - Věci, které mění vzhled nebo pravidla kanálu, jen **navrhnout** a nechat rozhodnout autora.
+- **Poučení ze scénáře ulož do společného souboru poučení** (např. `lessons.json`: `[{"pravidlo": "...", "oblast": "scenar|vyroba", "zdroj": "...", "datum": "..."}]`). Generátor scénářů ho vkládá do zadání každého dílu, takže stejná chyba se už neopakuje.
+
+### 3b. Nová série se vším, co už víš
+Když zakládáš novou sérii, generátor série dostane celý soubor poučení a smí použít jen to, co tvoje výroba opravdu umí ukázat (scény, rekvizity, oblečení postav). Díl 1 nové série projde stejným rozborem ještě **před** zveřejněním.
 
 ### 4. Data z analytiky (po ~24 h)
 - **TikTok Studio → Analýzy videa:** zhlédnutí, **průměrná doba sledování**, **% dokoukaných**, **kdy diváci odcházejí**, zdroj přenosu.
